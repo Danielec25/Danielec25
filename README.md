@@ -10,9 +10,10 @@
 
 ## 🚀 Sobre mim
 
+- 🤖 Data Engineer I na **Bemol Digital**
 - 🤖 Estagiária em Ciência de Dados na **Bemol Digital**, atuando com PySpark, Power BI e automação de pipelines
 - 🧪 Experiência em pesquisa aplicada no Projeto Super (UFAM/Samsung), com publicação científica
-- 🎓 Cursando **Sistemas de Informação** na UFAM – Previsão: Dez/2025
+- 🎓 Formada em  **Sistemas de Informação** na UFAM
 - 📚 Formação complementar em Engenharia de Dados com Databricks, Data Science e Azure Cloud
 - 💡 Curiosa, autodidata e apaixonada por transformar dados em valor
 
